@@ -1,0 +1,591 @@
+
+/* ==========================
+   LETTERS FOR DIFFERENT DAYS
+   Premium Father's Day Theme
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    background:#F8FAFC;
+    color:#1F2937;
+    overflow-x:hidden;
+    line-height:1.7;
+}
+
+/* ==========================
+   BACKGROUND GLOWS
+========================== */
+
+.glow{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+.glow-1{
+    width:400px;
+    height:400px;
+    background:#8DB4E2;
+    top:-100px;
+    left:-100px;
+    opacity:.25;
+}
+
+.glow-2{
+    width:350px;
+    height:350px;
+    background:#FFE9A8;
+    bottom:-100px;
+    right:-100px;
+    opacity:.25;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+    padding:80px 10%;
+    flex-wrap:wrap;
+}
+
+.hero-content{
+    flex:1;
+    min-width:320px;
+}
+
+.hero-content h1{
+    font-family:'Playfair Display', serif;
+    font-size:4rem;
+    margin-bottom:20px;
+    color:#1F2937;
+}
+
+.hero-content p{
+    font-size:1.15rem;
+    max-width:600px;
+    color:#4B5563;
+    margin-bottom:35px;
+}
+
+.primary-btn{
+    background:linear-gradient(
+        135deg,
+        #8DB4E2,
+        #A8C6EA
+    );
+    border:none;
+    padding:16px 32px;
+    border-radius:50px;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:
+    0 10px 30px rgba(141,180,226,.35);
+}
+
+.primary-btn:hover{
+    transform:translateY(-4px);
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    min-width:300px;
+}
+
+.image-placeholder{
+    width:400px;
+    height:500px;
+
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.4);
+
+    border-radius:30px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:1.2rem;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   SECTION TITLES
+========================== */
+
+section h2{
+    text-align:center;
+    font-family:'Playfair Display', serif;
+    font-size:2.6rem;
+    margin-bottom:50px;
+}
+
+/* ==========================
+   LETTER CARDS
+========================== */
+
+.letters-section{
+    padding:100px 10%;
+}
+
+.letter-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.letter-card{
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.4);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.08);
+}
+
+.letter-card:hover{
+    transform:translateY(-8px);
+}
+
+.letter-card span{
+    font-size:2rem;
+}
+
+.letter-card h3{
+    margin-top:15px;
+    font-size:1.1rem;
+}
+
+/* ==========================
+   AFFIRMATION SECTION
+========================== */
+
+.affirmation-section{
+    padding:100px 10%;
+    text-align:center;
+}
+
+#affirmation{
+    max-width:650px;
+    margin:auto;
+    font-size:1.2rem;
+    margin-bottom:30px;
+    color:#374151;
+}
+
+#affirmationBtn{
+    border:none;
+    padding:16px 34px;
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #FFE9A8,
+    #FFD977
+    );
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 30px rgba(255,217,119,.35);
+}
+
+#affirmationBtn:hover{
+    transform:translateY(-4px);
+}
+
+/* ==========================
+   APPRECIATION SECTION
+========================== */
+
+.appreciation-section{
+    padding:100px 10%;
+}
+
+.appreciation-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.appreciation-card{
+
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.4);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.08);
+
+    font-weight:500;
+}
+
+.appreciation-card:hover{
+    transform:translateY(-8px);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    padding:120px 10%;
+    text-align:center;
+}
+
+.footer-message{
+    max-width:700px;
+    margin:auto;
+    font-size:1.15rem;
+    color:#4B5563;
+}
+
+footer h3{
+    margin-top:25px;
+    font-family:'Playfair Display', serif;
+    font-size:2rem;
+}
+
+/* ==========================
+   MODAL
+========================== */
+
+.modal{
+    position:fixed;
+    inset:0;
+
+    background:
+    rgba(0,0,0,.45);
+
+    display:none;
+
+    align-items:center;
+    justify-content:center;
+
+    padding:20px;
+
+    z-index:999;
+}
+
+.modal-content{
+    width:100%;
+    max-width:800px;
+
+    position:relative;
+
+    animation:fadeIn .4s ease;
+}
+
+.close-btn{
+    position:absolute;
+    top:-15px;
+    right:-15px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+
+    font-size:1.5rem;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.15);
+}
+
+.letter-paper{
+
+    background:
+    linear-gradient(
+    to bottom,
+    #fffdf8,
+    #fffaf0
+    );
+
+    padding:60px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.15);
+}
+
+.letter-paper h2{
+    text-align:left;
+    margin-bottom:25px;
+}
+
+.letter-paper p{
+    font-family:'Playfair Display', serif;
+    font-size:1.15rem;
+    color:#374151;
+    white-space:pre-line;
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+    .hero{
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+
+    .hero-content p{
+        margin:auto;
+        margin-bottom:30px;
+    }
+}
+
+@media(max-width:768px){
+
+    .hero{
+        padding-top:120px;
+    }
+
+    .hero-content h1{
+        font-size:2.4rem;
+    }
+
+    section h2{
+        font-size:2rem;
+    }
+
+    .image-placeholder{
+        width:100%;
+        max-width:350px;
+        height:420px;
+    }
+
+    .letter-paper{
+        padding:35px;
+    }
+}
+
+/* ==========================
+   LETTER PAGES
+========================== */
+
+.letter-page{
+    max-width:900px;
+    margin:auto;
+    padding:100px 20px;
+}
+
+.letter-page h1{
+    text-align:center;
+    font-family:'Playfair Display', serif;
+    font-size:3rem;
+    margin-bottom:50px;
+}
+
+.back-btn{
+
+    display:inline-block;
+
+    padding:12px 24px;
+
+    text-decoration:none;
+
+    background:white;
+
+    color:#1F2937;
+
+    border-radius:50px;
+
+    margin-bottom:40px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.back-btn:hover{
+    transform:translateY(-3px);
+}
+
+.accordion{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.letter-link{
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    color:#1F2937;
+    font-weight:500;
+    transition:.3s;
+}
+.letter-link:hover{
+    color:#8DB4E2;
+
+}
+.letter-item{
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.4);
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+
+    cursor:pointer;
+
+    transition:.35s;}
+
+.letter-item:hover{
+    transform:translateY(-5px);}
+
+    .letter-toggle{
+        border:none;
+        background:white;
+        border-radius:20px;
+        padding:12px 20px;
+        cursor:pointer;
+        font-size:1rem;
+        font-weight:500;
+        color:#1F2937;
+        transition:.3s;
+        width:100%;
+        text-align:left;
+    }
+
+    .letter-toggle:hover{
+        background:#f0f0f0;
+        transform:translateX(5px);
+    }
+
+    .letter-content{
+        max-height:0;
+        overflow:hidden;
+        margin-top:15px;
+        color:#374151;
+        transition:max-height .3s ease;
+    }
+
+    .letter-content.active{
+        max-height:1000px;
+    }
+
+    .letter-content p{
+        font-family:'Caveat', cursive;
+        font-size:1.3rem;
+        font-weight:700;
+        line-height:1.8;
+    }
+
+
+
+@media(max-width:480px){
+
+    .hero-content h1{
+        font-size:2rem;
+    }
+
+    .primary-btn,
+    #affirmationBtn{
+        width:100%;
+    }
+
+    .letter-paper{
+        padding:25px;
+    }
+
+    .letter-paper p{
+        font-size:1rem;
+    }
+
+}

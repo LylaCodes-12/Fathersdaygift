@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letters for Different Days</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Background Effects -->
+<div class="glow glow-1"></div>
+<div class="glow glow-2"></div>
+
+<!-- HERO -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <h1>Letters for Different Days</h1>
+
+        <p>
+            For the days when work is heavy, travel is lonely,
+            or you simply need a reminder of how much you mean to us.
+        </p>
+
+        <button class="primary-btn">
+            Open Today's Letter
+        </button>
+
+    </div>
+
+
+</header>
+
+<!-- LETTER SECTION -->
+
+<section class="letters-section">
+
+    <h2>Choose a Letter</h2>
+
+    <div class="letter-grid">
+
+        <div class="letter-card" data-letter="tired">
+            <span>📩</span>
+            <a class="letter-link" href="tired.html">When you are tired</a>
+        </div>
+
+        <div class="letter-card" data-letter="work">
+            <span>💼</span>
+            <a class="letter-link" href="work.html">When Work Feels Overwhelming</a>
+        </div>
+
+        <div class="letter-card" data-letter="home">
+            <span>🏠</span>
+            <a class="letter-link" href="home.html">When You Miss Home</a>
+        </div>
+
+        <div class="letter-card" data-letter="hope">
+            <span>🌅</span>
+            <a class="letter-link" href="hope.html">When You Need Hope</a>
+        </div>
+
+        <div class="letter-card" data-letter="strength">
+            <span>💪</span>
+            <a class="letter-link" href="strength.html">When You Need Strength</a>
+        </div>
+
+        <div class="letter-card" data-letter="motivation">
+            <span>⭐</span>
+            <a class="letter-link" href="motivation.html">When You Need Motivation</a>
+        </div>
+
+        <div class="letter-card" data-letter="unappreciated">
+            <span>❤️</span>
+            <a class="letter-link" href="unappreciated.html">When You Feel Unappreciated</a>
+        </div>
+
+        <div class="letter-card" data-letter="smile">
+            <span>🎉</span>
+            <a class="letter-link" href="smile.html">When You Need a Smile</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AFFIRMATIONS -->
+
+<section class="affirmation-section">
+
+    <h2>A Reason to Keep Going</h2>
+
+    <p id="affirmation">
+        Click below whenever you need a reminder.
+    </p>
+
+    <button id="affirmationBtn">
+        Show Me a Reminder
+    </button>
+
+</section>
+
+<!-- APPRECIATION -->
+
+<section class="appreciation-section">
+
+    <h2>Things We Don't Say Enough</h2>
+
+    <div class="appreciation-grid">
+
+        <div class="appreciation-card">
+            Thank you for every sacrifice.
+        </div>
+
+        <div class="appreciation-card">
+            Thank you for your guidance.
+        </div>
+
+        <div class="appreciation-card">
+            Thank you for your strength.
+        </div>
+
+        <div class="appreciation-card">
+            Thank you for believing in us.
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p class="footer-message">
+        No matter where life takes you, your love,
+        guidance, and sacrifices travel with us every day.
+    </p>
+
+    <h3>Happy Father's Day, Dad.</h3>
+
+</footer>
+
+<!-- LETTER MODAL -->
+
+<div class="modal" id="letterModal">
+
+    <div class="modal-content">
+
+        <button class="close-btn">&times;</button>
+
+        <div class="letter-paper">
+
+            <h2 id="letterTitle"></h2>
+
+            <p id="letterText"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
